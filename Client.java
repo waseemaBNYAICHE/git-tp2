@@ -57,6 +57,6 @@ public class Client {
         System.out.println("ID : " + id);
         System.out.println("Nom : " + nom);
         System.out.println("Prénom : " + prenom);
-        System.out.println("Email : " + email);
+        System.out.println("voila Email : " + email);
     }
 }
